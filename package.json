@@ -1,0 +1,31 @@
+{
+  "name": "ai-docs-chatbot",
+  "version": "1.0.0",
+  "description": "Customer-support chatbot that answers from your own documents (RAG). Works with Gemini (free tier), OpenAI or a local Ollama model.",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "ingest": "node src/ingest-cli.js",
+    "test": "node test/run-test.js"
+  },
+  "keywords": [
+    "chatbot",
+    "rag",
+    "openai",
+    "gemini",
+    "ollama",
+    "express",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "multer": "^2.0.2",
+    "unpdf": "^3.0.0"
+  }
+}
